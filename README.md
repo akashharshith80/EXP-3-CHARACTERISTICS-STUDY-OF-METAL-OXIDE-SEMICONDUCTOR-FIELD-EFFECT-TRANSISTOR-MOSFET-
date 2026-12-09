@@ -28,7 +28,9 @@ A. Transfer Characteristics – Connect the MOSFET circuit in LTspice. VGS is va
 [Insert LTspice Transfer Characteristics Circuit Diagram Here]
 B. Drain Characteristics – Connect the MOSFET circuit in LTspice. VDS is varied for different constant values of VGS, and the corresponding ID is observed.
 [Insert LTspice Drain Characteristics Circuit Diagram Here]
-5. PROCEDURE
+<img width="914" height="189" alt="image" src="https://github.com/user-attachments/assets/45455af0-c5e5-4519-a53b-a205571afc23" />
+
+6. PROCEDURE
 A. Transfer Characteristics
 4.	Connect the MOSFET circuit as per the circuit diagram in LTspice.
 5.	Set the required VGS and VDS values.
@@ -84,8 +86,8 @@ rd = ΔVDS / ΔID
 Therefore,  rd = __________________ Ω
 9. RESULT
 Thus, the drain and transfer characteristics of the MOSFET were simulated using LTspice. The values of transconductance (gm) and drain resistance (rd) were determined from the respective characteristics.
-gm = __________________ S
-rd = __________________ Ω
+<img width="936" height="190" alt="image" src="https://github.com/user-attachments/assets/de482a0b-37e6-4764-8f8a-f9d4c69dc2b7" />
+
 10. PRECAUTIONS
 •	Check the MOSFET terminal connections before starting the simulation.
 •	Use appropriate voltage sweep limits.
